@@ -1,0 +1,21 @@
+# Widget Roadmap
+Planned Widgets for custom types in metadata. Some of these can be used for CRS too.
+
+## GeographicBoundingBox widget
+
+![alpha preview](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/GeographicExtent.png)
+
+This widget visualizes rectangular extent of a `GeographicBoundingBox` on a Mercator projection of world map. 
+Uses:
+* see the extent of validity
+* draw extent on map, as a search parameter for CRS, or for modifying existing metadata
+* fine tune coords with spinners
+
+## VerticalExtent
+
+Combine minimum and maximum on a single line.
+Now 
+![current](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/VerticalExtent.png) 
+
+Proposed  
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/VerticalExtent-mock.png)

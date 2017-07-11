@@ -20,9 +20,14 @@ Now
 Proposed  
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/VerticalExtent-mock.png)
 
-## Citation Date
+## CitationDate
 Combine date and type in a single cell  
 Current  
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/CitationDate.png)  
 Proposed  
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/CitationDate-mock.png)
+
+## ImmutableIdentifier
+ 
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/ImmutableIdentifier-mock.png)  
+We combine all the string elements into one cell on the same line as "Identifier". The "authority" field is a `Citation` which has a lot of components and is best kept in the tree format, as a child of Identifier

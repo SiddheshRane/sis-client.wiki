@@ -19,3 +19,10 @@ Now
 
 Proposed  
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/VerticalExtent-mock.png)
+
+## Citation Date
+Combine date and type in a single cell  
+Current  
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/CitationDate.png)  
+Proposed  
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/CitationDate-mock.png)

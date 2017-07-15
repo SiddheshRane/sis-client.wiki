@@ -31,3 +31,17 @@ Proposed
  
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/ImmutableIdentifier-mock.png)  
 We combine all the string elements into one cell on the same line as "Identifier". The "authority" field is a `Citation` which has a lot of components and is best kept in the tree format, as a child of Identifier
+
+## OnlineResource
+
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/OnlineResource-mock.png)
+
+## DefaultDimension
+Current  
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/DefaultDimension.png)  
+Proposed  
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/DefaultDimension-mock.png)
+
+## Band
+
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/Band.png)

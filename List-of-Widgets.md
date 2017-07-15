@@ -45,3 +45,7 @@ Proposed
 ## Band
 
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/Band.png)
+
+## Telephone
+
+![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/Telephone.png)

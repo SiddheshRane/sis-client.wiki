@@ -43,9 +43,15 @@ Proposed
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/DefaultDimension-mock.png)
 
 ## Band
-
+Numeric fields will actually be spinners, text field used for illustration
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/Band.png)
 
 ## Telephone
 
 ![proposed](https://github.com/SiddheshRane/sis-client/raw/master/screenshots/Telephone.png)
+
+## Contact, Address, Party
+
+These have mostly string fields, and a lot of them. In default tree view it will look exactly like a form using editable text fields. Some text fields will have formatters for email, URL, phone number etc.
+
+No special widget needed
